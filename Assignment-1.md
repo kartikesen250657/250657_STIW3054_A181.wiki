@@ -9,3 +9,8 @@ Sample output:
 ![capture](https://user-images.githubusercontent.com/37137214/47651249-a5194a00-dbbd-11e8-87e4-f90d58a1dd85.PNG)
 
 2)NETBEANS OUTPUT:
+
+![capture2](https://user-images.githubusercontent.com/37137214/47651572-8f585480-dbbe-11e8-9b45-1481db047e96.PNG)
+
+UML Diagram
+
