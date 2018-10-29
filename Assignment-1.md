@@ -4,3 +4,8 @@ Read data from a table of a website. Refer to the link below for the testing pur
 Convert/write the data from the table to a new MS Excel file.
 
 Sample output:
+1)EXCEL OUTPUT:
+
+![capture](https://user-images.githubusercontent.com/37137214/47651249-a5194a00-dbbd-11e8-87e4-f90d58a1dd85.PNG)
+
+2)NETBEANS OUTPUT:
