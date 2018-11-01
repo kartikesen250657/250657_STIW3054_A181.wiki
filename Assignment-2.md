@@ -25,6 +25,8 @@ http://chess-results.com/tnr380806.aspx?lan=1
 
 4) YOU TUBE Link:
 
-5) Refrences
+5) Refrences:ThinkTibits
+             ConcretePage
+             TutorialsPoint 
 
 
