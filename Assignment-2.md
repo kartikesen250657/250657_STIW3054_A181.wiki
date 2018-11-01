@@ -11,6 +11,7 @@ http://chess-results.com/tnr380806.aspx?lan=1
 ![capture14](https://user-images.githubusercontent.com/37137214/47835167-84c7d600-dddd-11e8-8b1b-23fca4e66bad.PNG)
 
 
-
-
 2) PDF FILE OUTPUT
+
+
+![capture15](https://user-images.githubusercontent.com/37137214/47835236-d6706080-dddd-11e8-9f99-cc6a20f0eafd.PNG)
