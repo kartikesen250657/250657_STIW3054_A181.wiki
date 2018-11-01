@@ -25,8 +25,8 @@ http://chess-results.com/tnr380806.aspx?lan=1
 
 4) YOU TUBE Link:
 
-5) Refrences:ThinkTibits
-             ConcretePage
-             TutorialsPoint 
+5) Refrences:https://www.mkyong.com/java/apache-poi-reading-and-writing-excel-file-in-java/
+                   https://scalding.io/2014/06/reading-data-from-a-external-partitioned-hive-table-in-scalding/
+                   TutorialsPoint 
 
 
