@@ -15,3 +15,6 @@ http://chess-results.com/tnr380806.aspx?lan=1
 
 
 ![capture15](https://user-images.githubusercontent.com/37137214/47835236-d6706080-dddd-11e8-9f99-cc6a20f0eafd.PNG)
+
+3)UML Diagram
+
