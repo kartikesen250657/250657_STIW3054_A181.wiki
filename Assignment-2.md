@@ -8,6 +8,8 @@ http://chess-results.com/tnr380806.aspx?lan=1
 1)NETBEANS OUTPUT
 
 
+![capture14](https://user-images.githubusercontent.com/37137214/47835167-84c7d600-dddd-11e8-8b1b-23fca4e66bad.PNG)
+
 
 
 
